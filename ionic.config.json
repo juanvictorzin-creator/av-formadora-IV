@@ -1,0 +1,7 @@
+{
+  "name": "avaliacao-ionic-firebase",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
